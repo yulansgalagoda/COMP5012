@@ -18,7 +18,7 @@ class Individual:
         self.crowding_distance = 0
 
     def evaluate(self, problem):
-        # We want to MAXIMIZE return and MINIMIZE risk.
+        # Need to MAXIMIZE return and MINIMIZE risk.
         # NSGA-II usually minimizes, so we will minimize (-Return) and (Risk)
         r, v = problem.evaluate(self.genes)
         self.return_val = r
@@ -180,4 +180,5 @@ if __name__ == "__main__":
     plt.title('NSGA-II Optimization Results')
     plt.legend()
     plt.grid(True)
+
     plt.show()
