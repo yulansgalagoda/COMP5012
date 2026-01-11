@@ -65,7 +65,7 @@ class PortfolioProblem:
             if len(parts) >= 2:
                 # Store as (Risk/Variance, Return) to match X-Y plotting standard
                 # The file is: Mean_Return, Variance
-                # We want: x=Variance, y=Return
+                # Requirement: x=Variance, y=Return
                 self.benchmark_data.append((float(parts[1]), float(parts[0])))
         
         self.benchmark_data = np.array(self.benchmark_data)
@@ -122,4 +122,5 @@ if __name__ == "__main__":
     plt.title('Portfolio Optimization: Random Search vs Benchmark')
     plt.legend()
     plt.grid(True)
+
     plt.show()
